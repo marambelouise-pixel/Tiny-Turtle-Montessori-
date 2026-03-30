@@ -1,0 +1,75 @@
+SECTION: Welcome
+SUBJECT: Welcome
+IMG: /images/padlet_img_v4_0.jpg
+BODY: Thank you for your interest in our amazing school. We hope that we will tick all your boxes.
+
+SECTION: How to navigate Padlet
+SUBJECT: How to navigate padlet
+IMG: /images/padlet_img_v4_1.jpg
+BODY: It is so easy to navigate. Just scroll, scroll,scroll. Just scroll up to see all our information  Should you need more information. Please feel free to contact me.
+
+SECTION: All about us
+SUBJECT: A little about us.
+IMG: /images/padlet_img_v4_2.jpg
+BODY: Welcome to Tiny Turtles Montessori!Tiny Turtles Montessori is a small and nurturing nursery school catering to children aged 1 year through to 6 years. We follow the full Montessori curriculum and seamlessly blend it with traditional elements, making the transition into a traditional primary school easy for your child.Located on the border of Kambanji and Chisipite at 61 A Drew Road, our school is a safe, stimulating, and supportive environment where every child can thrive. We are open Monday to Thursday from 7:15am to 4pm and on Fridays from 7:15am to 12pm during the school term. During school holidays, we operate by appointment.Our classes include:**Turtle Class** (Ages 1-2)**Seahorse Class** (Ages 2-3)**Dolphin Class - Grade 00** (Ages 3-4)**Whale Class - Grade 0** (Ages 4-5)
+
+SECTION: Turtle Class
+SUBJECT: Turtle Class 1-2year old
+IMG: /images/padlet_img_v4_3.jpg
+BODY: Turtle Class (Ages 1-2): Laying the Foundation for Lifelong LearningThe Turtle Class is the very foundation of your child's journey through our school. This class is 100% Montessori, focusing on practical life and fine motor development. Our little turtles are immersed in a nurturing environment where they learn to recognize numbers 1, 2, and 3, as well as colors and shapes.We place a strong emphasis on sensory play, which is a daily part of the children's activities. Sensory play is crucial for developing multiple senses and expanding vocabulary, as it allows children to explore and understand the world around them in a hands-on way. Our dedicated staff ensures that each child's individual needs are met, fostering a love of learning and independence from an early age.
+
+SECTION: Seahorse Class
+SUBJECT: Seahorse Class 2-3 year old
+IMG: /images/padlet_img_v4_4.jpg
+BODY: Seahorse Class (Ages 2-3): A Blend of Montessori and Traditional LearningIn the Seahorse Class, we are dedicated to providing a full Montessori education with a small fusion of traditional elements. At this age, Montessori education focuses on fostering independence, developing fine motor skills, and enhancing vocabulary. Our approach emphasizes hands-on learning, where children are encouraged to explore and engage with their environment through carefully designed activities.Montessori teachings include:**Practical Life Skills**: Activities like pouring, spooning, and buttoning that help children develop coordination and self-reliance.**Sensorial Activities**: Exercises that help children refine their senses and understand concepts such as size, shape, color, and texture.**Language Development**: Building vocabulary through storytelling, conversations, and interactive language games.**Mathematics**: Introducing basic mathematical concepts through concrete materials that help children understand numbers and quantities.In addition to the Montessori curriculum, we also focus on hand-eye coordination, which is crucial for many daily tasks and future learning. Our days are filled with lots of singing and dancing, which not only make learning fun but also help develop rhythm, coordination, and expressive skills. Our dedicated teachers create a warm and supportive environment where every child can thrive and grow.
+
+SECTION: Dolphin Class
+SUBJECT: Dolphin Class 3-4 Year old - Grade 0
+IMG: /images/padlet_img_v4_5.jpg
+BODY: Welcome to our Dolphin Class (Grade 00 ) 3-4 year olds, this is where the magic of learning begins! This is the first step in your child's educational journey towards preparing them for Grade 0.In our Grade 00 class, we blend Montessori principles with traditional learning methods. This combination allows children the freedom to explore and learn at their own pace while ensuring that they are well-prepared for the next step into the "big class," Grade 0.We follow a structured curriculum that focuses on the development of fine motor skills. This includes activities to ensure that children develop a proper pincer grip, gain control in coloring, and recognize sounds and numbers. Additionally, we emphasize understanding number values to build a strong foundation in numeracy.Our classroom environment is designed to foster independence, creativity, and a love for learning. We provide a nurturing space where children can thrive, explore, and discover the joy of learning. Join us as we embark on this exciting journey of growth and discovery. We look forward to nurturing your child's potential and preparing them for a successful transition to Grade 0🌟
+
+SECTION: Whale Class
+SUBJECT: 
+IMG: /images/padlet_img_v4_6.jpg
+BODY: Welcome to the Grade 0 Whale Class!In our big Grade 0 class, we blend Montessori principles with traditional education to create a seamless transition for children into Grade 1. This unique fusion enables our students to experience the best of both worlds, fostering an environment that encourages independence while adhering to a structured curriculum.Our focus areas include:1. **Gross Motor Development**: We engage children in activities that enhance their large muscle movements, which are crucial for physical coordination and strength.2. **Cognitive Development**: Through various hands-on activities and problem-solving tasks, we nurture their intellectual growth and critical thinking skills.3. **Language Development**: We emphasize language skills through storytelling, conversation, and our reading programs.4. **Music**: Music is an integral part of our curriculum, aiding in auditory development and providing a joyful learning experience.5. **Social and Emotional Development**: We create a supportive and nurturing environment where children learn to interact with peers, manage emotions, and develop empathy.Each of these areas plays a significant role in preparing our students for Grade 1. In Grade 0, we incorporate a variety of worksheets to emphasize the written aspect of learning. This practice helps children develop fine motor skills and become comfortable with writing.We introduce our students to the Montessori Pink Series, which marks the beginning of their reading journey. This program is reinforced with our Jolly Phonics program, ensuring a comprehensive approach to literacy development.Our classroom is a place where children can explore, learn, and grow at their own pace, all while being guided and supported by our dedicated educators. We are committed to providing a holistic education that prepares them for the exciting adventures of Grade 1 and beyond.Join us in the Grade 0 Whale Class, where the journey of learning and discovery begins! 🐋📚
+
+SECTION: Grade 1
+SUBJECT: 
+IMG: /images/padlet_img_v4_7.jpg
+BODY: 🎉 Exciting News from Tiny Turtles Montessori! 🎉We are thrilled to announce that starting January 2026, we will be opening our very first Grade 1 Class!This unique class blends the best of Montessori and Traditional learning approaches, guided by a dual curriculum of Montessori and Cambridge. Our holistic program is designed to nurture confident, curious, and capable learners.✨ What we offer in Grade 1:- 🎶 Music (Recorder lessons)- 🤸🏽‍♀️ Physical Education with Tumble Bugs- 💃🏽 Dance with Miss Gabby- 🎼 Music Appreciation Sessions- 📚 Library TimeFor more information or to register your interest, please contact Renarte at 📞 0774 102 733.Let’s grow together—one joyful step at a time!
+
+SECTION: Our Curriculum
+SUBJECT: Our Curriculum
+IMG: /images/padlet_img_v4_8.jpg
+BODY: Our CurriculumWelcome to our unique educational journey, where we blend the Montessori philosophy with traditional learning methods to provide a comprehensive and enriching experience for every child. Our curriculum is meticulously designed by a team of dedicated teachers to cater to the diverse needs of different age groups, ensuring a seamless transition from one class to the next.**Montessori Fusion Approach**We believe in the power of the Montessori method, which emphasizes independence, self-paced learning, and hands-on activities. By integrating these principles with traditional learning, we create a balanced and dynamic environment where children can thrive academically, socially, and emotionally.**Tailored for Every Age Group**Our curriculum is specifically crafted to meet the developmental needs of each age group. From the gentle beginnings in the Turtle Class to the more structured learning in the Whale Class, we provide a steady and continuous flow of education that prepares children for their next steps.**Class Progression****Turtle Class and Seahorse Class (Early Years)**: The journey begins with a focus on sensory exploration, fine and gross motor skills, and foundational cognitive development. Children are encouraged to discover and learn through play and guided activities. **Grade 0**: As children move to the big class, we enhance their learning experience with a combination of Montessori materials and traditional worksheets. This stage emphasizes gross motor development, cognitive growth, language acquisition, music, and social-emotional skills. **Whale Class**: In this final stage before Grade 1, we concentrate on refining fine motor skills, developing literacy through the Montessori Pink Series and Jolly Phonics program, and reinforcing numeracy concepts. Children engage in a variety of written activities to build their confidence and competence in academic tasks.**Holistic Development**Our curriculum covers all key areas of development:- **Motor Skills**: Activities for both fine and gross motor development.- **Cognitive Skills**: Problem-solving, critical thinking, and intellectual growth.- **Language Skills**: Reading, writing, and verbal communication.- **Music and Arts**: Creative expression and auditory development.- **Social and Emotional Skills**: Building empathy, cooperation, and emotional regulation.We are committed to providing a nurturing and stimulating learning environment where each child can flourish. Our curriculum is more than just an academic roadmap; it is a journey of growth, discovery, and endless possibilities.Join us in this adventure, and let's make learning magical! 🌟
+
+SECTION: Extra Activities
+SUBJECT: Extra Activities and Club
+IMG: /images/padlet_img_v4_9.jpg
+BODY: We are thrilled to offer an exciting variety of extra activities for everyone to enjoy! These include Tumble Bugs - Gross motor development, music, library sessions, sensory play, dance and movement, as well as arts and crafts.Additionally, we have a swimming club which is once a week.
+
+SECTION: Want to apply
+SUBJECT: 
+IMG: undefined
+BODY: Application for Enrollment into Tiny Turtles Montessori.Please kindly send us a WhatsApp on 0774102733 to request an application form then fill in this application form and send it right back to us. Tiny Turtles Montessori takes children from as young as 12m to 5 years of age.  We may take a little while to get back to you, but please do bare with us!  We are very active and hands on with the children in our care every day!  We aim to respond to your application within two weeks.If your little one is placed onto the waiting list, please note that we will be continually checking back to your little one's application.  There is no need to chase us up :) We will most certainly be in touch if a place does arise for your little one at any time! xx
+
+SECTION: School Tours
+SUBJECT: School tours
+IMG: /images/padlet_img_v4_11.jpg
+BODY: School tours are scheduled by appointment. In order to book an appointment please WhatsApp or call the school number (0774102733).
+
+SECTION: Current Fees
+SUBJECT: 
+IMG: /images/padlet_img_v4_12.jpg
+BODY: 
+
+SECTION: Useful Contacts
+SUBJECT: Useful Contacts
+IMG: undefined
+BODY: Mobile and WhatsApp number - 0774102733Email Address - tinyturtlesmontessori@gmail.com
+
+SECTION: Special Needs Children
+SUBJECT: 
+IMG: /images/padlet_img_v4_14.jpg
+BODY: 
+

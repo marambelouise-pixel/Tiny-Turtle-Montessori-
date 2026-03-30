@@ -1,22 +1,20 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Turtle } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '@/lib/utils';
 
 const links = [
-  { name: 'Home', path: '/' },
-  { name: 'About', path: '/about' },
-  { name: 'Academics', path: '/academics' },
-  { name: 'School Life', path: '/school-life' },
-  { name: 'Admissions', path: '/admissions' },
-  { name: 'Contact', path: '/contact' },
+  { name: 'Home', path: '#home' },
+  { name: 'About', path: '#about' },
+  { name: 'Academics', path: '#academics' },
+  { name: 'School Life', path: '#school-life' },
+  { name: 'Admissions', path: '#admissions' },
+  { name: 'Contact', path: '#contact' },
 ];
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -26,54 +24,46 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close mobile menu on route change
-  useEffect(() => {
-    setIsMobileMenuOpen(false);
-  }, [location.pathname]);
-
-  const isHome = location.pathname === '/';
-  const navBackground = isScrolled || !isHome ? 'bg-white shadow-md py-4' : 'bg-transparent py-6';
-  const textColor = isScrolled || !isHome ? 'text-stone-800' : 'text-white';
-  const logoColor = isScrolled || !isHome ? 'text-amber-600' : 'text-white';
+  const navBackground = isScrolled ? 'bg-white shadow-md py-4' : 'bg-transparent py-6';
+  const textColor = isScrolled ? 'text-sky-900' : 'text-white';
 
   return (
     <nav
       className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out',
+        'fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out border-t-4 border-t-rose-500',
         navBackground
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <Turtle className={cn('h-8 w-8 transition-colors duration-300', logoColor)} />
+          <a href="#home" className="flex items-center space-x-2 group">
+            <img src="/images/padlet_img_v4_0.jpg" alt="Tiny Turtles Montessori Logo" className="h-10 w-10 rounded-full object-cover border-2 border-white shadow-sm" referrerPolicy="no-referrer" />
             <span className={cn('font-serif text-2xl font-bold tracking-tight transition-colors duration-300', textColor)}>
-              Tiny Turtle Montessori
+              Tiny Turtles Montessori
             </span>
-          </Link>
+          </a>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {links.map((link) => (
-              <Link
+              <a
                 key={link.path}
-                to={link.path}
+                href={link.path}
                 className={cn(
-                  'text-sm font-medium transition-colors hover:text-amber-500',
-                  textColor,
-                  location.pathname === link.path && 'text-amber-600 font-semibold'
+                  'text-sm font-medium transition-colors hover:text-rose-500',
+                  textColor
                 )}
               >
                 {link.name}
-              </Link>
+              </a>
             ))}
-            <Link
-              to="/admissions"
-              className="bg-amber-600 text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-amber-700 transition-colors shadow-sm"
+            <a
+              href="#admissions"
+              className="bg-rose-500 text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-rose-600 transition-colors shadow-sm"
             >
               Apply Now
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -99,24 +89,23 @@ export default function Navbar() {
           >
             <div className="px-4 pt-2 pb-6 space-y-1">
               {links.map((link) => (
-                <Link
+                <a
                   key={link.path}
-                  to={link.path}
-                  className={cn(
-                    'block px-3 py-3 rounded-md text-base font-medium text-stone-800 hover:bg-stone-50 hover:text-amber-600',
-                    location.pathname === link.path && 'bg-stone-50 text-amber-600'
-                  )}
+                  href={link.path}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block px-3 py-3 rounded-md text-base font-medium text-sky-900 hover:bg-sky-50 hover:text-rose-500"
                 >
                   {link.name}
-                </Link>
+                </a>
               ))}
               <div className="pt-4">
-                <Link
-                  to="/admissions"
-                  className="block w-full text-center bg-amber-600 text-white px-5 py-3 rounded-md text-base font-medium hover:bg-amber-700 transition-colors"
+                <a
+                  href="#admissions"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block w-full text-center bg-rose-500 text-white px-5 py-3 rounded-md text-base font-bold hover:bg-rose-600 transition-colors"
                 >
                   Apply Now
-                </Link>
+                </a>
               </div>
             </div>
           </motion.div>

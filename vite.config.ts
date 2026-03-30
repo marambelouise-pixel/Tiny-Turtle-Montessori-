@@ -14,6 +14,10 @@ export default defineConfig(({mode}) => {
       alias: {
         '@': path.resolve(__dirname, './src'),
       },
+      dedupe: ['react', 'react-dom', 'three', '@react-three/fiber', '@react-three/drei'],
+    },
+    optimizeDeps: {
+      include: ['@react-three/fiber', '@react-three/drei', 'three'],
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
